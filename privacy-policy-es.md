@@ -1,58 +1,177 @@
-# Política de Privacidad - ES
+# Política de privacidad – Adhan y Guía de Oración
 
-**Nombre de la aplicación:** Adhan & Prayer Guide  
-**Desarrollador:** Futurity Dev  
-**Última actualización:** 15 de marzo de 2026  
+**Última actualización: 7 de diciembre de 2026**
 
-Gracias por usar **Adhan & Prayer Guide** desarrollado por Futurity Dev. Proteger la privacidad de nuestros usuarios es una prioridad. Esta política explica cómo se utiliza la información cuando usas nuestra aplicación.
+## 1. Introducción e información de la aplicación
 
-## 1. Uso de la información
+En **Futurity Dev**, respetamos su privacidad y nos comprometemos a proteger sus datos personales. Esta Política de privacidad explica cómo se recopila, utiliza, almacena y comparte la información cuando utiliza la aplicación **Adhan y Guía de Oración**.
 
-La aplicación puede solicitar acceso a ciertas funciones del dispositivo para proporcionar sus funcionalidades principales.
+La aplicación está destinada al público en general y no ha sido diseñada ni promocionada específicamente para niños.
 
-### Información de ubicación
+**Desarrollador:** Futurity Dev
 
-La aplicación puede solicitar acceso a la ubicación del dispositivo (GPS o red) para calcular los horarios de oración, determinar la dirección de la Qibla y mostrar mezquitas cercanas.
+**Correo electrónico de contacto:** hello@futuritydev.com
 
-Los datos de ubicación se **procesan únicamente en el dispositivo** y **no se transmiten ni almacenan**.
+## 2. Información almacenada en su dispositivo
 
-### Notificaciones
+La aplicación almacena cierta información localmente en su dispositivo para mejorar su experiencia y proporcionar sus funciones principales. Esta información puede incluir:
 
-La aplicación puede enviar notificaciones para recordar los horarios de oración. Estas pueden desactivarse en cualquier momento desde la configuración.
+Configuración de ubicación, como el país y la ciudad.
 
-## 2. Servicios de terceros
+Preferencias de horarios de oración y métodos de cálculo.
 
-### Servicios de mapas
+Configuración de idioma, apariencia y tamaño de fuente.
 
-La función "Buscar mezquitas cercanas" puede abrir Apple Maps o Google Maps.
+Preferencias de notificaciones y recordatorios.
 
-Google Privacy Policy:  
-https://policies.google.com/privacy
+Datos del contador digital de Tasbih.
 
-## 3. Seguridad de los datos
+Datos del Seguimiento de Ramadán, como el ayuno, las actividades religiosas, la lectura del Corán, el dhikr, las donaciones y las notas personales.
 
-La aplicación no almacena datos personales ni historial de ubicación en servidores. Todos los cálculos se realizan localmente.
+Información almacenada en caché, como los datos del calendario islámico y los horarios de Ramadán.
 
-La aplicación **no recopila ni comparte datos personales**.
+Estado de la membresía Premium almacenado en caché.
 
-## 4. Privacidad de los niños
+Esta información se almacena localmente en el espacio de almacenamiento de la aplicación en su dispositivo. Según la arquitectura técnica actual de la aplicación, estos datos no se transmiten a ningún servidor propio del desarrollador.
 
-La aplicación puede ser utilizada por usuarios de todas las edades y no recopila información personal.
+## 3. Información de ubicación
 
-## 5. Servicios de publicidad
+La aplicación puede solicitar permiso para acceder a la ubicación de su dispositivo con el fin de ofrecer las siguientes funciones:
 
-La aplicación puede utilizar **Google AdMob** para mostrar anuncios.
+Calcular los horarios de oración según su ubicación.
 
-Google puede utilizar identificadores publicitarios para mostrar anuncios más relevantes.
+Determinar la dirección de la Qibla.
 
-Más información:  
-https://policies.google.com/privacy
+Proporcionar información relacionada con la ubicación.
 
-## 6. Cambios en esta política
+Los cálculos básicos de los horarios de oración y de la dirección de la Qibla se realizan dentro de la aplicación. Cuando sea necesario, el sistema operativo o los servicios de mapas de Apple o Google pueden utilizar servicios de ubicación o geocodificación inversa.
 
-Esta política puede actualizarse periódicamente.
+Cuando selecciona la opción de buscar mezquitas cercanas, la aplicación puede abrir la aplicación de mapas instalada en su dispositivo para mostrar los resultados.
 
-## 7. Contacto
+No almacenamos un historial de sus movimientos de ubicación en los servidores del desarrollador.
 
-Email: hello@futuritydev.com  
-Developer: Futurity Dev
+## 4. Servicios de terceros
+
+La aplicación puede utilizar servicios de terceros para proporcionar determinadas funciones y mostrar anuncios.
+
+### Google AdMob
+
+La aplicación utiliza Google AdMob para mostrar anuncios a los usuarios que no tienen una membresía Premium.
+
+Utilizamos la configuración de anuncios no personalizados (Non-Personalized Ads). Sin embargo, Google puede seguir procesando determinados datos técnicos, entre ellos:
+
+Dirección IP o información de ubicación aproximada.
+
+Identificadores del dispositivo o identificadores publicitarios.
+
+Información del dispositivo y del sistema operativo.
+
+Interacciones del usuario con los anuncios.
+
+Datos de diagnóstico y rendimiento.
+
+Para obtener más información sobre cómo Google procesa los datos, consulte la [Política de privacidad de Google](https://policies.google.com/privacy).
+
+### Google User Messaging Platform (UMP)
+
+La aplicación puede utilizar Google User Messaging Platform (UMP) para gestionar el consentimiento de los usuarios y las preferencias de privacidad relacionadas con la publicidad. Según los requisitos aplicables en su región, esto puede incluir mostrar opciones de consentimiento, permitir rechazar la publicidad personalizada y modificar las preferencias de privacidad.
+
+### RevenueCat
+
+La aplicación utiliza RevenueCat para gestionar las suscripciones y las compras dentro de la aplicación.
+
+Se puede procesar la siguiente información:
+
+Un identificador anónimo de usuario de la aplicación.
+
+Identificadores de productos y suscripciones.
+
+Estado de la suscripción y fechas de vencimiento o renovación.
+
+Información de transacciones y recibos necesarios para verificar las compras.
+
+No recibimos los datos de su tarjeta bancaria ni su información de pago. Los pagos se procesan a través de Apple App Store o Google Play.
+
+Puede consultar más información en la [Política de privacidad de RevenueCat](https://www.revenuecat.com/privacy/).
+
+### Otros servicios
+
+La aplicación puede utilizar timeapi.io para obtener información sobre la hora y GitHub para comprobar si hay actualizaciones disponibles de la aplicación.
+
+## 5. Suscripciones y funciones Premium
+
+La aplicación ofrece suscripciones Premium mensuales y anuales, así como una opción de compra de por vida.
+
+La membresía Premium elimina los anuncios de la aplicación.
+
+Las compras, restauraciones y cancelaciones se gestionan a través de Apple App Store o Google Play, de acuerdo con los términos y las políticas de cada tienda.
+
+Tenga en cuenta que eliminar la aplicación de su dispositivo no cancela automáticamente una suscripción activa.
+
+## 6. Notificaciones y recordatorios
+
+La aplicación puede enviar notificaciones locales relacionadas con los horarios de oración y los recordatorios configurados por el usuario.
+
+Estas notificaciones se programan directamente en su dispositivo. Actualmente, la aplicación no depende de un sistema de notificaciones push remotas gestionado por un servidor del desarrollador.
+
+Puede gestionar o desactivar los permisos de notificación desde la configuración de su dispositivo.
+
+## 7. Conservación y eliminación de datos
+
+Los datos locales se almacenan en su dispositivo mientras sean necesarios para proporcionar las funciones de la aplicación.
+
+Puede eliminar estos datos borrando los datos de la aplicación desde la configuración de su dispositivo o desinstalando la aplicación. Tenga en cuenta que determinados datos o suscripciones gestionados por servicios de terceros pueden estar sujetos a sus propias políticas de conservación.
+
+Actualmente, la aplicación no ofrece una cuenta de usuario gestionada por el desarrollador ni un sistema centralizado para eliminar los datos de una cuenta.
+
+Si tiene preguntas sobre la privacidad o el tratamiento de datos, puede ponerse en contacto con nosotros mediante la dirección de correo electrónico indicada en esta política.
+
+## 8. Privacidad de los menores
+
+La aplicación está destinada al público en general y no ha sido diseñada específicamente ni está dirigida a menores de 13 años.
+
+La aplicación no impide técnicamente que los menores la utilicen y no requiere la creación de una cuenta personal.
+
+Si usted es padre, madre o tutor legal y considera que su hijo ha proporcionado datos personales a alguno de los servicios de terceros utilizados por la aplicación, le recomendamos revisar las políticas de privacidad de dichos servicios y ponerse en contacto con nosotros si es necesario.
+
+## 9. Seguridad de la información
+
+Adoptamos medidas técnicas adecuadas para ayudar a proteger la información procesada a través de la aplicación.
+
+Sin embargo, no se puede garantizar la seguridad absoluta de ningún método de almacenamiento o transmisión electrónica.
+
+Le recomendamos mantener su dispositivo protegido y actualizar periódicamente tanto el sistema operativo como la aplicación.
+
+## 10. Derechos del usuario y privacidad
+
+Dependiendo de su país de residencia y de la legislación aplicable, usted puede tener determinados derechos relacionados con sus datos personales, entre ellos:
+
+El derecho a conocer cómo se procesan sus datos.
+
+El derecho a solicitar acceso a sus datos personales.
+
+El derecho a solicitar la rectificación o eliminación de sus datos, cuando corresponda.
+
+El derecho a retirar su consentimiento para el tratamiento de datos, cuando sea posible.
+
+El derecho a modificar sus preferencias de privacidad y publicidad.
+
+Para ejercer sus derechos o realizar consultas, puede ponerse en contacto con nosotros en:
+
+**hello@futuritydev.com**
+
+## 11. Cambios en esta Política de privacidad
+
+Podemos actualizar esta Política de privacidad periódicamente para reflejar cambios técnicos o legales, así como actualizaciones de la aplicación.
+
+La versión actualizada se publicará en esta página con la fecha de última actualización modificada.
+
+Le recomendamos revisar esta página periódicamente.
+
+## 12. Contacto
+
+Si tiene preguntas o dudas sobre esta Política de privacidad o sobre cómo se procesan sus datos, puede ponerse en contacto con nosotros:
+
+**Futurity Dev**
+
+**Correo electrónico:** hello@futuritydev.com
