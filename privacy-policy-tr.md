@@ -1,4 +1,4 @@
-# EZAN VE NAMAZ REHBERİ – GİZLİLİK POLİTİKASI
+# Gizlilik Politikası – Ezan Vakti ve Namaz Rehberi
 
 **Geliştirici:** Futurity Dev  
 **Uygulama:** Ezan ve Namaz Rehberi  
