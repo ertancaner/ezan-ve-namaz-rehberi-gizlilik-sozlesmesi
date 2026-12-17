@@ -1,6 +1,6 @@
 # Política de privacidad – Adhan y Guía de Oración
 
-**Última actualización: 7 de diciembre de 2026**
+**Última actualización: 18 de diciembre de 2026**
 
 ## 1. Introducción e información de la aplicación
 
@@ -33,6 +33,12 @@ Información almacenada en caché, como los datos del calendario islámico y los
 Estado de la membresía Premium almacenado en caché.
 
 Esta información se almacena localmente en el espacio de almacenamiento de la aplicación en su dispositivo. Según la arquitectura técnica actual de la aplicación, estos datos no se transmiten a ningún servidor propio del desarrollador.
+
+**Fototeca:** Cuando decide guardar la imagen de la Imsakiye en su galería, la aplicación solicita permiso de acceso a la fototeca solo para añadir ese archivo. La aplicación no lee las fotos de su galería ni las envía a ningún lugar.
+
+**Sensores de movimiento:** La brújula de la Qibla utiliza la brújula (magnetómetro), el acelerómetro y los sensores de movimiento de su dispositivo. Estos datos se usan únicamente en su dispositivo, en tiempo real, para calcular la dirección; no se guardan ni se transmiten.
+
+**Correo de comentarios:** Cuando decide enviar comentarios desde la aplicación, se abre la aplicación de correo de su dispositivo. Para ayudarnos a entender su consulta, se añaden automáticamente al correo la versión de la aplicación, el número de compilación, el sistema operativo y su versión, y el idioma de la aplicación. El correo solo se envía a hello@futuritydev.com cuando usted decide enviarlo, y puede eliminar esta información antes de enviarlo.
 
 ## 3. Información de ubicación
 

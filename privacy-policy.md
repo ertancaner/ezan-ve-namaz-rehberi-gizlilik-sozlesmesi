@@ -1,8 +1,8 @@
-# Privacy Policy – Adhnan and Prayer Guide
+# Privacy Policy – Adhan and Prayer Guide
 
 **Developer:** Futurity Dev
 
-**Last updated:** December 7, 2026
+**Last updated:** December 18, 2026
 
 Welcome to the Privacy Policy page for Ezan ve Namaz Rehberi.
 

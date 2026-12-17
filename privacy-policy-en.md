@@ -1,6 +1,6 @@
 # Privacy Policy – Adhan and Prayer Guide
 
-**Last updated: December 7, 2026**
+**Last updated: December 18, 2026**
 
 ## 1. Introduction and App Information
 
@@ -33,6 +33,12 @@ Cached information, such as Islamic calendar and prayer timetable data.
 Cached premium membership status.
 
 This information is stored locally in the app's storage on your device. Based on the app's current technical architecture, this data is not transmitted to a server operated by the developer.
+
+**Photo library:** When you choose to save the Imsakiye image to your gallery, the app asks for photo library permission only to add that file. The app does not read the photos in your gallery or send them anywhere.
+
+**Motion sensors:** The Qibla compass uses your device's compass (magnetometer), accelerometer and motion sensors. This sensor data is used only on your device, in real time, to calculate direction; it is not stored or transmitted.
+
+**Feedback email:** When you choose to send feedback from the app, your device's email app opens. To help us understand your issue, the app version, build number, operating system and its version, and the app language are added to the email automatically. The email is sent to hello@futuritydev.com only when you choose to send it, and you can remove this information before sending.
 
 ## 3. Location Information
 

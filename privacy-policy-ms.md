@@ -1,6 +1,6 @@
 # Dasar Privasi – Adhan dan Panduan Solat
 
-**Kemas kini terakhir: 7 Disember 2026**
+**Kemas kini terakhir: 18 Disember 2026**
 
 ## 1. Pengenalan dan Maklumat Aplikasi
 
@@ -33,6 +33,12 @@ Maklumat yang disimpan dalam cache, seperti data kalendar Islam dan jadual waktu
 Status keahlian Premium yang disimpan dalam cache.
 
 Maklumat ini disimpan secara setempat dalam ruang storan aplikasi pada peranti anda. Berdasarkan seni bina teknikal aplikasi pada masa ini, data tersebut tidak dihantar ke mana-mana pelayan milik pembangun.
+
+**Galeri foto:** Apabila anda memilih untuk menyimpan imej Imsakiah ke galeri, aplikasi meminta kebenaran galeri foto hanya untuk menambah fail tersebut. Aplikasi tidak membaca foto dalam galeri anda dan tidak menghantarnya ke mana-mana.
+
+**Sensor gerakan:** Kompas Kiblat menggunakan kompas (magnetometer), pecutan meter dan sensor gerakan peranti anda. Data sensor ini hanya digunakan pada peranti anda secara langsung untuk mengira arah; data tersebut tidak disimpan atau dihantar.
+
+**E-mel maklum balas:** Apabila anda memilih untuk menghantar maklum balas dari aplikasi, aplikasi e-mel pada peranti anda akan dibuka. Bagi membantu kami memahami isu anda, versi aplikasi, nombor binaan, sistem pengendalian serta versinya dan bahasa aplikasi ditambah ke e-mel secara automatik. E-mel hanya dihantar ke hello@futuritydev.com apabila anda memilih untuk menghantarnya, dan anda boleh memadam maklumat ini sebelum menghantar.
 
 ## 3. Maklumat Lokasi
 

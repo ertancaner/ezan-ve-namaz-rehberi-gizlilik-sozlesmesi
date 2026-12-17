@@ -1,6 +1,6 @@
 # Datenschutzerklärung – Gebetszeiten und Qibla
 
-**Zuletzt aktualisiert: 7. Dezember 2026**
+**Zuletzt aktualisiert: 18. Dezember 2026**
 
 ## 1. Einleitung und Informationen zur App
 
@@ -33,6 +33,12 @@ Zwischengespeicherte Daten, beispielsweise Informationen zum islamischen Kalende
 Zwischengespeicherter Status der Premium-Mitgliedschaft.
 
 Diese Informationen werden lokal im Speicherbereich der App auf Ihrem Gerät gespeichert. Nach der derzeitigen technischen Architektur werden diese Daten nicht an einen eigenen Server des Entwicklers übermittelt.
+
+**Fotomediathek:** Wenn Sie das Imsakiye-Bild in Ihrer Galerie speichern möchten, fragt die App nur zum Hinzufügen dieser Datei nach der Berechtigung für die Fotomediathek. Die App liest keine Fotos aus Ihrer Galerie und sendet sie nirgendwohin.
+
+**Bewegungssensoren:** Der Qibla-Kompass nutzt den Kompass (Magnetometer), den Beschleunigungssensor und die Bewegungssensoren Ihres Geräts. Diese Sensordaten werden nur auf Ihrem Gerät in Echtzeit zur Richtungsberechnung verwendet; sie werden weder gespeichert noch übertragen.
+
+**Feedback-E-Mail:** Wenn Sie aus der App Feedback senden, öffnet sich die E-Mail-App Ihres Geräts. Damit wir Ihr Anliegen besser verstehen, werden App-Version, Build-Nummer, Betriebssystem und dessen Version sowie die App-Sprache automatisch in die E-Mail eingefügt. Die E-Mail wird nur dann an hello@futuritydev.com gesendet, wenn Sie sie selbst absenden; Sie können diese Angaben vor dem Senden entfernen.
 
 ## 3. Standortinformationen
 

@@ -1,6 +1,6 @@
 # Kebijakan Privasi – Adhan dan Panduan Salat
 
-**Terakhir diperbarui: 7 Desember 2026**
+**Terakhir diperbarui: 18 Desember 2026**
 
 ## 1. Pendahuluan dan Informasi Aplikasi
 
@@ -33,6 +33,12 @@ Informasi yang disimpan dalam cache, seperti data kalender Islam dan jadwal Rama
 Status keanggotaan Premium yang disimpan dalam cache.
 
 Informasi ini disimpan secara lokal di ruang penyimpanan aplikasi pada perangkat Anda. Berdasarkan arsitektur teknis aplikasi saat ini, data tersebut tidak dikirimkan ke server milik pengembang.
+
+**Galeri foto:** Saat Anda memilih menyimpan gambar Imsakiyah ke galeri, aplikasi meminta izin galeri foto hanya untuk menambahkan file tersebut. Aplikasi tidak membaca foto di galeri Anda dan tidak mengirimkannya ke mana pun.
+
+**Sensor gerak:** Kompas Kiblat menggunakan kompas (magnetometer), akselerometer, dan sensor gerak perangkat Anda. Data sensor ini hanya digunakan di perangkat Anda secara langsung untuk menghitung arah; data tersebut tidak disimpan maupun dikirim.
+
+**Email masukan:** Saat Anda memilih mengirim masukan dari aplikasi, aplikasi email di perangkat Anda akan terbuka. Agar kami dapat memahami masalah Anda dengan lebih baik, versi aplikasi, nomor build, sistem operasi beserta versinya, dan bahasa aplikasi ditambahkan ke email secara otomatis. Email hanya dikirim ke hello@futuritydev.com jika Anda memilih mengirimnya, dan Anda dapat menghapus informasi ini sebelum mengirim.
 
 ## 3. Informasi Lokasi
 

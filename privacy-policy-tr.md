@@ -2,7 +2,7 @@
 
 **Geliştirici:** Futurity Dev  
 **Uygulama:** Ezan ve Namaz Rehberi  
-**Son Güncelleme:** 7 Aralık 2026
+**Son Güncelleme:** 18 Aralık 2026
 
 Futurity Dev olarak kullanıcılarımızın gizliliğine önem veriyoruz. Ezan ve Namaz Rehberi uygulamasını kullanırken hangi bilgilerin işlendiği, bu bilgilerin hangi amaçlarla kullanıldığı ve kullanıcıların gizlilik tercihlerini nasıl yönetebileceği hakkında sizi bilgilendirmek istiyoruz.
 
@@ -46,6 +46,12 @@ Uygulamanın kendi kullanıcı veritabanı veya geliştiriciye ait bir kullanıc
 Ramazan takip kayıtlarınız ve kişisel notlarınız geliştiriciye ait bir sunucuya gönderilmez.
 
 Uygulama tarafından oluşturulan imsakiye görselleri ve PDF dosyaları cihaz üzerinde hazırlanır. Bu dosyalar için kullanılan geçici dosyalar uygulamanın çalışma alanında oluşturulur.
+
+**Fotoğraf arşivi:** İmsakiye görselini galerinize kaydetmek istediğinizde, yalnızca bu dosyayı eklemek için fotoğraf arşivi izni istenir. Uygulama galerinizdeki fotoğrafları okumaz ve herhangi bir yere göndermez.
+
+**Hareket sensörleri:** Kıble pusulası için cihazınızın pusula (manyetometre), ivmeölçer ve hareket sensörlerinden yararlanılır. Bu sensör verileri yalnızca cihazınızda, yön hesaplamak için anlık olarak kullanılır; kaydedilmez ve gönderilmez.
+
+**Geri bildirim e-postası:** Uygulamadan geri bildirim göndermeyi seçtiğinizde cihazınızın e-posta uygulaması açılır. Sorununuzu daha iyi anlayabilmemiz için e-postaya uygulama sürümü, derleme numarası, işletim sistemi ve sürümü ile uygulama dili otomatik olarak eklenir. E-posta, siz göndermeyi onayladığınızda hello@futuritydev.com adresine iletilir; göndermeden önce bu bilgileri silebilirsiniz.
 
 ## 3. Konum Bilgileri
 
